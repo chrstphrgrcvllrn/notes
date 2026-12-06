@@ -103,6 +103,8 @@ hr { border: 0; border-top: 1px solid var(--divider); margin: 0 20px; }
 .lp-table td, .lp-table th { border: 1px solid var(--border); padding: 6px 10px; min-width: 60px; text-align: left; }
 .lp-table th { background: var(--hover); font-weight: 600; }
 
+.i-link { --i: url(/icons/link.svg); }
+.i-copy { --i: url(/icons/document-duplicate.svg); }
 /* Link button: ( 🔗 example.com/page | ⧉ ) */
 .lp-linkbtn { display: inline-flex; align-items: center; margin: 0 2px; border: 1px solid var(--border); border-radius: 8px; background: var(--surface); font-size: .9em; vertical-align: baseline; overflow: hidden; user-select: none; }
 .lp-linkbtn a { display: inline-flex; align-items: center; gap: 5px; padding: 1px 8px; color: var(--link); text-decoration: none; }

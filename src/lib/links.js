@@ -23,13 +23,13 @@ export function linkButton(url) {
   a.href = url
   a.target = '_blank'
   a.rel = 'noopener noreferrer'
-  a.innerHTML = '<i class="icon" style="--i:url(/icons/link.svg)"></i>'
+  a.innerHTML = '<i class="icon i-link"></i>'
   a.append(label(url))
   const copy = document.createElement('button')
   copy.className = 'lp-copy'
   copy.type = 'button'
   copy.title = 'Copy link'
-  copy.innerHTML = '<i class="icon" style="--i:url(/icons/document-duplicate.svg)"></i>'
+  copy.innerHTML = '<i class="icon i-copy"></i>'
   span.append(a, copy)
   return span
 }
